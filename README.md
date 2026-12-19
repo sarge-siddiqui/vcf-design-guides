@@ -43,7 +43,7 @@ VCF 9.0 goes out of general support 24 days before vSphere 8.0 does. A plan that
 
 ## Related
 
-- [vcertscan](https://github.com/sec-slyone/vcertscan) — credential-free TLS certificate inventory. The tool that produces the "before" picture for the certificate operating model.
+- [vcertscan](https://github.com/sarge-siddiqui/vcertscan) — credential-free TLS certificate inventory. The tool that produces the "before" picture for the certificate operating model.
 - [The Architect's Field Guide](https://www.mohammadsiddiqui.com) — the reasoning behind these documents, written up at length.
 
 ## Contributing
